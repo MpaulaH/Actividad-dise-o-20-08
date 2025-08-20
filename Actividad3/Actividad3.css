@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+    width: 35%;
+    height: 65vh;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 2px;
+    margin: 0 auto;
+    margin-top: 100px;
+    
+}
+main section{
+    outline: 5px solid black;
+}
+main section article .subcaja{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(64, 147, 224);
+    outline: 6px solid black;
+}

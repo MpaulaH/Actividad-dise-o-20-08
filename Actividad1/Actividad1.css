@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main {
+    width: 35%;
+    height: 65vh;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 2px;
+    margin: 0 auto;
+    margin-top: 100px;
+    
+}
+main section{
+    outline: 5px solid black;
+}
+main .caja1{
+    grid-column: 2/3;
+    grid-row: 3/4;
+    display: flex;
+    flex-direction: column;
+} 
+main .caja1 .superior, .inferior{
+    flex: 1;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+main .caja2{
+    grid-column: 4/5;
+    grid-row: 1/2;
+    display: flex;
+    flex-direction: column;
+}
+main .caja2 .superior, .inferior{
+    flex: 1;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+main section article .subcaja{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(120, 64, 224);
+    outline: 6px solid black;
+}
+main .caja3{
+    grid-column: 1/2;
+    grid-row: 4/5;
+    display: flex;
+    flex-direction: column;
+}
+main .caja3 .superior, .inferior{
+    flex: 1;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
